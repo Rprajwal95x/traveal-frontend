@@ -7,7 +7,7 @@ import Packages from "./component/Packages";
 import Cart from "./component/Cart";
 import Gallery from "./component/Gallery";
 import Contact from "./component/Contact";
-import ContactSuccess from "./component/ContactSuccess";
+
 
 function App() {
   return (
@@ -21,7 +21,7 @@ function App() {
         <Route path="/cart" element={<Cart></Cart>}></Route>
         <Route path="/gallery" element={<Gallery></Gallery>}></Route>
         <Route path="/contact" element={<Contact></Contact>}></Route>
-        {/* <Route path=""element={<ContactSuccess></ContactSuccess>}></Route> */}
+        
       </Routes>
     </BrowserRouter>
   );
